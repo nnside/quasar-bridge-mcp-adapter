@@ -1,0 +1,42 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Syntax check
+        run: |
+          python -m py_compile src/mcp_proxy.py
+          bash -n install.sh
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if a secret looks committed
+        run: |
+          if grep -rInE 'mcp_[0-9a-f]{16,}|private_[A-Za-z0-9]{16,}' \
+               --exclude-dir=.git --exclude-dir=.github . ; then
+            echo "::error::Похоже на реальный Secret URL в файлах репозитория"
+            exit 1
+          fi
+          echo "секретов не найдено"

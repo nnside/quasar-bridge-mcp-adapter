@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Секреты и локальная конфигурация
+.env
+*.env
+!examples/env.example
+*.log
+*.log.1
+
+# Бэкапы установщика
+*.bak-*
+*.pre-reinstall
+*.pre-update-*
+
+# Сборки и архивы
+dist/
+build/
+*.zip
+
+# Редакторы и ОС
+.vscode/
+.idea/
+.DS_Store
+*.swp

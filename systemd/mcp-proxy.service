@@ -1,0 +1,16 @@
+[Unit]
+Description=MCP proxy for Quasar Bridge (ha-mcp compatibility shim)
+Documentation=https://github.com/nnside/quasar-bridge-mcp-adapter
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=__USER__
+EnvironmentFile=__ENVFILE__
+ExecStart=__EXEC__
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
