@@ -7,16 +7,18 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # ubuntu-latest указывает на 26.04, где нет Python 3.9.
+    # 24.04 — последний образ с полным набором версий.
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.9", "3.11", "3.12"]
+        python-version: ["3.9", "3.11", "3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python-version }}
 
@@ -29,9 +31,9 @@ jobs:
         run: python -m unittest discover -s tests -v
 
   secrets:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Fail if a secret looks committed
         run: |
           if grep -rInE 'mcp_[0-9a-f]{16,}|private_[A-Za-z0-9]{16,}' \
