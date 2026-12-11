@@ -1,5 +1,7 @@
 # Готовый текст issue в апстрим
 
+> [← Оглавление](README.md) · [Установка](INSTALL.md) · [Обновление](UPDATE.md) · [Удаление](UNINSTALL.md) · [Отказ от прокси](DROP-PROXY.md) · [Неполадки](TROUBLESHOOTING.md) · [Архитектура](ARCHITECTURE.md) · [Глоссарий](GLOSSARY.md) · [FAQ](FAQ.md)
+
 Репозиторий: `skrashevich/quasar-bridge`.
 Заголовок:
 

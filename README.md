@@ -10,6 +10,38 @@
 
 Голосовая команда «Алиса, открой штору в спальне» снова работает.
 
+## С чего начать
+
+| Если вы… | Откройте |
+|---|---|
+| ставите впервые | [docs/INSTALL.md](docs/INSTALL.md) |
+| не понимаете терминов | [docs/GLOSSARY.md](docs/GLOSSARY.md) |
+| получили `exposed_entities: 0` | [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) |
+| хотите знать, почему сломалось | [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
+| обновляетесь или меняете токен | [docs/UPDATE.md](docs/UPDATE.md) |
+| убираете адаптер | [docs/UNINSTALL.md](docs/UNINSTALL.md) |
+| ждёте фикс в Bridge | [docs/DROP-PROXY.md](docs/DROP-PROXY.md) |
+| хотите помочь | [CONTRIBUTING.md](CONTRIBUTING.md) |
+
+**Полное оглавление документации — [docs/README.md](docs/README.md).**
+Частые вопросы — [docs/FAQ.md](docs/FAQ.md).
+
+## Содержание
+
+- [Проблема](#проблема)
+- [Как это работает](#как-это-работает)
+- [Требования](#требования)
+- [Установка](#установка)
+- [Управление](#управление)
+- [Конфигурация](#конфигурация)
+- [Безопасность](#безопасность)
+- [Совместимость](#совместимость)
+- [Структура проекта](#структура-проекта)
+- [Разработка](#разработка)
+- [Устранение неполадок](#устранение-неполадок)
+- [About this repository](#about-this-repository)
+- [Лицензия](#лицензия)
+
 ## Проблема
 
 Quasar Bridge строит инвентарь устройств из ответа MCP-инструмента
@@ -193,8 +225,18 @@ MCP_PROXY_PORT=8899
 ├── src/mcp_proxy.py            адаптер
 ├── systemd/mcp-proxy.service   шаблон юнита (подстановки при установке)
 ├── examples/env.example        шаблон файла секрета
-├── tests/test_adapter.py       юнит-тесты
-├── docs/                       инструкции и архитектура
+├── tests/test_adapter.py       юнит-тесты на фикстурах
+├── docs/
+│   ├── README.md               оглавление документации
+│   ├── INSTALL.md              установка с нуля
+│   ├── UPDATE.md               обновление, смена токена и порта
+│   ├── UNINSTALL.md            удаление
+│   ├── DROP-PROXY.md           отказ от адаптера после фикса
+│   ├── TROUBLESHOOTING.md      симптомы и диагностика
+│   ├── ARCHITECTURE.md         почему сломалось и как устроено
+│   ├── GLOSSARY.md             термины
+│   ├── FAQ.md                  частые вопросы
+│   └── UPSTREAM-ISSUE.md       текст баг-репорта в апстрим
 ├── .github/                    CI и шаблон issue
 ├── Makefile                    короткие команды
 ├── CHANGELOG.md

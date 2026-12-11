@@ -1,5 +1,7 @@
 # Обновление
 
+> [← Оглавление](README.md) · [Установка](INSTALL.md) · [Удаление](UNINSTALL.md) · [Отказ от прокси](DROP-PROXY.md) · [Неполадки](TROUBLESHOOTING.md) · [Архитектура](ARCHITECTURE.md) · [Глоссарий](GLOSSARY.md) · [FAQ](FAQ.md)
+
 ## Адаптера
 
 ```sh

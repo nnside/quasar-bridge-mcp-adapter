@@ -1,5 +1,7 @@
 # Установка
 
+> [← Оглавление](README.md) · [Обновление](UPDATE.md) · [Удаление](UNINSTALL.md) · [Отказ от прокси](DROP-PROXY.md) · [Неполадки](TROUBLESHOOTING.md) · [Архитектура](ARCHITECTURE.md) · [Глоссарий](GLOSSARY.md) · [FAQ](FAQ.md)
+
 ## 0. Предпосылки
 
 - Home Assistant 2026.12+ с ha-mcp 9.x (in-process сервер, Secret URL).

@@ -1,5 +1,7 @@
 # Удаление
 
+> [← Оглавление](README.md) · [Установка](INSTALL.md) · [Обновление](UPDATE.md) · [Отказ от прокси](DROP-PROXY.md) · [Неполадки](TROUBLESHOOTING.md) · [Архитектура](ARCHITECTURE.md) · [Глоссарий](GLOSSARY.md) · [FAQ](FAQ.md)
+
 ## Убрать адаптер
 
 Сначала верните колонку на прямой адрес — иначе Bridge останется без HA:

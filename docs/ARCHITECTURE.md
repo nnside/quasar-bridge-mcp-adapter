@@ -1,5 +1,7 @@
 # Архитектура
 
+> [← Оглавление](README.md) · [Установка](INSTALL.md) · [Обновление](UPDATE.md) · [Удаление](UNINSTALL.md) · [Отказ от прокси](DROP-PROXY.md) · [Неполадки](TROUBLESHOOTING.md) · [Глоссарий](GLOSSARY.md) · [FAQ](FAQ.md)
+
 ## Почему вообще нужен адаптер
 
 Quasar Bridge строит инвентарь устройств в два шага:
